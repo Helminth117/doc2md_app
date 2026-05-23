@@ -1,0 +1,6 @@
+.venv/
+uploads/
+outputs/
+__pycache__/
+*.pyc
+app_final.py

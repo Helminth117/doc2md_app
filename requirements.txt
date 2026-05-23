@@ -1,0 +1,6 @@
+flask
+pdfplumber
+mammoth
+python-pptx
+openpyxl
+odfpy
