@@ -1,14 +1,24 @@
-# doc2md
+<p align="center">
+  <a href="https://github.com/Helminth117">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Helminth117/Helminth117/main/assets/icono-blanco-transparente.png">
+      <img src="https://raw.githubusercontent.com/Helminth117/Helminth117/main/assets/icono-negro-transparente.png" alt="helminth117" width="64">
+    </picture>
+  </a>
+</p>
+
+<h1 align="center">doc2md</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-2B2B2B?style=flat-square&labelColor=0D0D0D&logoColor=F5F5F5&logo=python" alt="Python 3.10+">
+  <img src="https://img.shields.io/badge/Flask-3.x-2B2B2B?style=flat-square&labelColor=0D0D0D&logoColor=F5F5F5&logo=flask" alt="Flask 3.x">
+  <img src="https://img.shields.io/badge/Licencia-MIT-2B2B2B?style=flat-square&labelColor=0D0D0D&logoColor=F5F5F5" alt="Licencia MIT">
+</p>
 
 Convierte PDF, DOCX, PPTX, XLSX y archivos de LibreOffice a Markdown limpio para usar con LLMs.
 
 Enviar un `.md` a un modelo de lenguaje consume menos tokens que un PDF y produce mejores resultados — este proyecto automatiza esa conversión con una interfaz web local.
 
-![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-3.x-000000?style=flat&logo=flask)
-![License](https://img.shields.io/badge/License-MIT-green?style=flat)
-
----
 
 ## Formatos soportados
 
@@ -99,3 +109,14 @@ doc2md_app/
 ## Licencia
 
 MIT
+
+---
+
+<p align="center">
+  <a href="https://github.com/Helminth117">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Helminth117/Helminth117/main/assets/logotipo-blanco-transparente.png">
+      <img src="https://raw.githubusercontent.com/Helminth117/Helminth117/main/assets/logotipo-negro-transparente.png" alt="helminth117" width="180">
+    </picture>
+  </a>
+</p>
